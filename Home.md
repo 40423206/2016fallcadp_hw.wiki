@@ -1,9 +1,13 @@
 设定网络 
+
 git config --global http.proxy http://proxy.mdemtw:3128
+
 git config --global https.proxy http://proxy.mdemtw:3128
 
 设定账号
+
 git config --global user.name "40423206"
+
 git config --global user.email 40423206@gm……
 
 从GitHub上clone资料  修改后推送回GitHub 步骤
