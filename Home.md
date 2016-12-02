@@ -1,8 +1,8 @@
 设定网络 
 
-git config --global http.proxy http://proxy.mdemtw:3128
+git config --global http.proxy http://proxy.mde.tw:3128
 
-git config --global https.proxy http://proxy.mdemtw:3128
+git config --global https.proxy http://proxy.mde.tw:3128
 
 设定账号
 
